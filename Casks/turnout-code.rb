@@ -1,8 +1,8 @@
 cask "turnout-code" do
-  version "0.1.0-20261228.2-57e62ea"
-  sha256 "14163187b5bec61f0a9b6a5c60d3e1c3fc6241df1cfb9ed1fd40376407f410a3"
+  version "0.1.0-20261228.1-a1fb76d"
+  sha256 "d4edd570ee29d297a66513186a532d5d414bce5f1ea0a1627dbdb617a134625d"
 
-  url "https://github.com/d-513/TurnoutCode/releases/download/macos-\#\{version\}/TurnoutCode-\#\{version\}-arm64.dmg",
+  url "https://github.com/d-513/TurnoutCode/releases/download/rolling-\#\{version\}/TurnoutCode-\#\{version\}-arm64.dmg",
       verified: "github.com/d-513/TurnoutCode/"
   name "Turnout Code"
   desc "Self-hosted control plane for coding agents"
@@ -10,7 +10,7 @@ cask "turnout-code" do
 
   livecheck do
     url "https://github.com/d-513/TurnoutCode/releases"
-    regex(/^macos-(\d+(?:\.\d+)+-\d+\.\d+-[0-9a-f]+)$/i)
+    regex(/^rolling-(\d+(?:\.\d+)+-\d+\.\d+-[0-9a-f]+)$/i)
     strategy :github_releases
   end
 
