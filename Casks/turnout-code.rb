@@ -1,6 +1,6 @@
 cask "turnout-code" do
-  version "0.1.0-20261227.1-16ef9f8"
-  sha256 "3ba9998109c93365703c970849d3581f08b740f4a08f73ea9a6926605fa83eae"
+  version "0.1.0-20261228.2-57e62ea"
+  sha256 "14163187b5bec61f0a9b6a5c60d3e1c3fc6241df1cfb9ed1fd40376407f410a3"
 
   url "https://github.com/d-513/TurnoutCode/releases/download/macos-\#\{version\}/TurnoutCode-\#\{version\}-arm64.dmg",
       verified: "github.com/d-513/TurnoutCode/"
