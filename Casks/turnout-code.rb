@@ -1,6 +1,6 @@
 cask "turnout-code" do
-  version "0.1.0-20261228.2-6fedfab"
-  sha256 "4545ad522c0874463521f8c5627d5741c62c0f3d3b36480c8d9205a9f3fe0295"
+  version "0.1.0-20261229.3-4490f49"
+  sha256 "a416a2346d9d35a813ee214ae4b2634f3682636d4a1d0af97d5583eeb6818c12"
 
   url "https://github.com/d-513/TurnoutCode/releases/download/rolling-\#\{version\}/TurnoutCode-\#\{version\}-arm64.dmg",
       verified: "github.com/d-513/TurnoutCode/"
@@ -46,8 +46,9 @@ cask "turnout-code" do
     This rolling build is ad-hoc signed (not Apple-notarized), so Homebrew cleared
     com.apple.quarantine on Turnout Code.app after install.
 
-    `turnout` and `turnoutd` are linked on PATH from inside the app bundle so the
-    CLI, daemon, and desktop app always stay on the exact same build.
+    `turnout` (CLI & interactive TUI — run `turnout` or `turnout tui`) and `turnoutd`
+    are linked on PATH from inside the app bundle so the CLI/TUI, daemon, and desktop
+    app always stay on the exact same build.
     To run the node as a background LaunchAgent, run:
       turnoutd join <hub-url> --join-token <token>
   EOS
