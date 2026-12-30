@@ -1,6 +1,6 @@
 cask "turnout-code" do
-  version "0.1.0-20261229.4-9151e63"
-  sha256 "ef9a4629009eb694b4275b0a22d3580d8c2074270c3843e5bad187ba9e056405"
+  version "0.1.0-20261230.5-f2e42fc"
+  sha256 "539371738d69b4084ed4d2bfdeebb4b3b655b079fb9869a6a958027e32d7cae8"
 
   url "https://github.com/d-513/TurnoutCode/releases/download/rolling-\#\{version\}/TurnoutCode-\#\{version\}-arm64.dmg",
       verified: "github.com/d-513/TurnoutCode/"
